@@ -1,0 +1,91 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background: black url(kepek/black.png);
+}
+main{
+    background-color: white;
+    width: 80%;
+    max-width: 800px;
+    margin: auto;
+}
+header{ 
+    height: 300px;
+    background-image: url(kepek/game.jpg);
+    color: rgb(133, 3, 3);
+}
+h1 {
+  position: relative;
+  left: -100%;
+  animation: slideIn 1s forwards;
+}
+
+@keyframes slideIn {
+  to {
+    left: 0;
+  }
+}
+nav{
+    background-color: rgb(54, 54, 54);
+    height: 40px;
+}
+nav ul{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: grid;
+    grid-template-columns: 100px 100px;
+
+}
+nav a{
+    text-decoration: none;
+    color: white;
+}
+nav li{
+    padding: 10px;
+    border-right: 1px solid grey;
+    text-align: center;
+}
+nav a:hover{
+    background-color: yellow;
+}
+nav li:hover a{
+    color: black
+}
+
+article{
+    padding: 5px;
+}
+article img{
+    float: right;
+    width: 300px;
+    padding-bottom: 5px;
+    padding-right: 5px;
+}
+.torol{
+    clear: both;
+}
+footer{
+    background-color: yellow;
+    text-align: center;
+}
+header h1{
+    padding-top:200px ;
+    padding-left: 50px;
+}
+#aktiv{
+    background-color: yellow;
+}
+@media screen and  (max-width:500px){
+    nav ul{
+        grid-template-columns: 1fr ;
+    }
+    main{
+        width: 100%;
+        font-size: calc(10px +2vw);
+    }
+    article img{
+        float: none;
+    }
+}
